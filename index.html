@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Austin Scale Busters Inc. | 5.0★ Rated Plumbing Excellence</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* Premium Variables & Reset */
+        :root {
+            --primary: #1E3A8A; /* Premium navy blue */
+            --secondary: #F59E0B; /* Golden amber */
+            --accent: #10B981; /* Emerald green */
+            --dark: #111827; /* Premium dark */
+            --light: #F9FAFB; /* Clean light */
+            --gray: #6B7280; /* Professional gray */
+            --light-gray: #E5E7EB;
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --shadow-gold: 0 10px 20px rgba(245, 158, 11, 0.2);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            color: var(--dark);
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section-padding {
+            padding: 120px 0;
+        }
+        
+        /* Premium Header */
+        .premium-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo-brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, var(--primary), #2d4fa8);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .logo-icon:before {
+            content: '';
+            position: absolute;
+            width: 150%;
+            height: 150%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            transform: translateX(-100%) rotate(45deg);
+            transition: var(--transition);
+        }
+        
+        .logo-icon:hover:before {
+            transform: translateX(100%) rotate(45deg);
+        }
+        
+        .logo-icon i {
+            color: white;
+            font-size: 30px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.9rem;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.1;
+        }
+        
+        .logo-text p {
+            font-size: 0.85rem;
+            color: var(--gray);
+            margin-top: 5px;
+        }
+        
+        .nav-menu ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 5px 0;
+            position: relative;
+            transition: var(--transition);
+        }
+        
+        .nav-menu a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary);
+            transition: var(--transition);
+        }
+        
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-menu a:hover:after {
+            width: 100%;
+        }
+        
+        .header-cta .btn {
+            margin-left: 20px;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+        }
+        
+        /* Premium Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 36px;
+            border-radius: 10px;
+            font-weight: 700;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            gap: 12px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            font-size: 1.05rem;
+        }
+        
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        .btn:hover:before {
+            left: 100%;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), #2d4fa8);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-secondary {
+            background: linear-gradient(135deg, var(--secondary), #fbbf24);
+            color: var(--dark);
+            box-shadow: var(--shadow-gold);
+        }
+        
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(245, 158, 11, 0.3);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+        
+        /* Premium Hero */
+        .premium-hero {
+            background: linear-gradient(rgba(30, 58, 138, 0.92), rgba(30, 58, 138, 0.88)), 
+                        url('https://images.unsplash.com/photo-1621967299229-c6e7085b9f54?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 200px 0 140px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 14px 30px;
+            border-radius: 50px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .hero-badge i {
+            color: #FFD700;
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 25px;
+            color: white;
+            line-height: 1.1;
+        }
+        
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 50px;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 300;
+        }
+        
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 80px;
+            flex-wrap: wrap;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: white;
+            display: block;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+        
+        /* Premium About */
+        .premium-about {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+        
+        .about-text h2 {
+            margin-bottom: 25px;
+            font-size: 2.8rem;
+        }
+        
+        .about-features {
+            margin: 40px 0;
+        }
+        
+        .about-feature {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--accent), #34d399);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            flex-shrink: 0;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .feature-icon i {
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .feature-text h4 {
+            margin-bottom: 8px;
+            color: var(--dark);
+            font-size: 1.3rem;
+        }
+        
+        .about-image {
+            position: relative;
+        }
+        
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow-xl);
+            transition: var(--transition);
+        }
+        
+        .about-image:hover img {
+            transform: translateY(-10px) scale(1.02);
+        }
+        
+        .rating-badge {
+            position: absolute;
+            bottom: -25px;
+            right: -25px;
+            background: linear-gradient(135deg, var(--secondary), #fbbf24);
+            color: var(--dark);
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: var(--shadow-gold);
+            text-align: center;
+            min-width: 180px;
+        }
+        
+        .rating-badge h3 {
+            font-size: 3rem;
+            margin-bottom: 0;
+            color: var(--dark);
+        }
+        
+        .rating-badge p {
+            font-weight: 700;
+            font-size: 1rem;
+            margin-top: 5px;
+        }
+        
+        /* Premium Services */
+        .premium-services {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+        
+        .section-subtitle {
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+        
+        .section-title h2 {
+            font-size: 3rem;
+            color: var(--dark);
+            margin-bottom: 25px;
+        }
+        
+        .section-title p {
+            color: var(--gray);
+            max-width: 750px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(370px, 1fr));
+            gap: 35px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .service-img {
+            height: 240px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .service-img:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(transparent, rgba(0,0,0,0.1));
+            z-index: 1;
+        }
+        
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .service-card:hover .service-img img {
+            transform: scale(1.1);
+        }
+        
+        .service-content {
+            padding: 35px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .service-content h3 {
+            color: var(--primary);
+            margin-bottom: 18px;
+            font-size: 1.7rem;
+        }
+        
+        .service-content p {
+            flex-grow: 1;
+            font-size: 1.05rem;
+            color: var(--gray);
+        }
+        
+        .service-link {
+            margin-top: 25px;
+            color: var(--secondary);
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            text-decoration: none;
+            font-size: 1.05rem;
+        }
+        
+        .service-link i {
+            margin-left: 10px;
+            transition: var(--transition);
+        }
+        
+        .service-link:hover i {
+            transform: translateX(8px);
+        }
+        
+        /* Premium Testimonial */
+        .premium-testimonial {
+            background: linear-gradient(135deg, var(--accent), #34d399);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .testimonial-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .testimonial-content h2 {
+            font-size: 2.8rem;
+            margin-bottom: 25px;
+            color: white;
+        }
+        
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 50px;
+            margin-top: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .testimonial-rating {
+            color: #FFD700;
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+        }
+        
+        .testimonial-text {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .author-img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), #2d4fa8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .author-info h4 {
+            color: white;
+            margin-bottom: 5px;
+            font-size: 1.3rem;
+        }
+        
+        /* Premium CTA */
+        .premium-cta {
+            background: linear-gradient(rgba(17, 24, 39, 0.95), rgba(17, 24, 39, 0.92)), 
+                        url('https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-content {
+            max-width: 850px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .cta-content h2 {
+            font-size: 3.2rem;
+            margin-bottom: 25px;
+            color: white;
+        }
+        
+        .cta-content p {
+            font-size: 1.3rem;
+            margin-bottom: 50px;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+        
+        /* Premium Contact */
+        .premium-contact {
+            background: white;
+            position: relative;
+        }
+        
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .contact-info {
+            padding: 70px;
+            background: linear-gradient(135deg, var(--dark), #1f2937);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-info:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 200%;
+            background: linear-gradient(transparent, rgba(255, 255, 255, 0.05));
+            transform: rotate(30deg);
+        }
+        
+        .contact-info h2 {
+            color: white;
+            margin-bottom: 35px;
+            position: relative;
+            z-index: 1;
+            font-size: 2.5rem;
+        }
+        
+        .contact-info p {
+            margin-bottom: 35px;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+            font-size: 1.1rem;
+        }
+        
+        .contact-details {
+            margin-top: 50px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        
+        .contact-detail-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        .contact-detail-icon i {
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .contact-form {
+            padding: 70px;
+        }
+        
+        .form-group {
+            margin-bottom: 30px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--dark);
+            font-size: 1.05rem;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 18px;
+            border: 1px solid var(--light-gray);
+            border-radius: 10px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+        }
+        
+        textarea.form-control {
+            min-height: 180px;
+            resize: vertical;
+        }
+        
+        /* Premium Footer */
+        .premium-footer {
+            background: var(--dark);
+            color: white;
+            padding: 100px 0 40px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+        
+        .footer-col h3 {
+            color: white;
+            margin-bottom: 30px;
+            font-size: 1.5rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 1.05rem;
+        }
+        
+        .footer-links a:hover {
+            color: var(--secondary);
+            padding-left: 8px;
+        }
+        
+        .footer-cta {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .footer-cta h4 {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        
+        .social-link {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .social-link:hover {
+            background: var(--secondary);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.95rem;
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .hero-content h1 {
+                font-size: 3.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.8rem;
+            }
+        }
+        
+        @media (max-width: 1024px) {
+            .about-content,
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 100px;
+                left: 0;
+                width: 100%;
+                background: white;
+                padding: 25px;
+                box-shadow: var(--shadow-lg);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+            }
+            
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .nav-menu ul {
+                flex-direction: column;
+                gap: 25px;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 350px;
+            }
+            
+            .contact-info, .contact-form {
+                padding: 50px 35px;
+            }
+            
+            .header-cta {
+                display: none;
+            }
+            
+            .rating-badge {
+                position: relative;
+                bottom: 0;
+                right: 0;
+                margin-top: 30px;
+            }
+            
+            .hero {
+                padding: 180px 0 100px;
+            }
+            
+            .section-padding {
+                padding: 100px 0;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonial-card {
+                padding: 30px 20px;
+            }
+        }
+        
+        /* Floating Action Button */
+        .fab {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--secondary), #fbbf24);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark);
+            box-shadow: var(--shadow-gold);
+            z-index: 999;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .fab:hover {
+            transform: scale(1.15) rotate(15deg);
+            box-shadow: 0 15px 30px rgba(245, 158, 11, 0.4);
+        }
+        
+        .fab i {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        
+        /* Additional Premium Effects */
+        .shine-effect {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .shine-effect:after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            transform: translateX(-100%) rotate(45deg);
+            transition: var(--transition);
+        }
+        
+        .shine-effect:hover:after {
+            transform: translateX(100%) rotate(45deg);
+        }
+    </style>
+</head>
+<body>
+    <!-- Premium Header -->
+    <header class="premium-header">
+        <div class="container header-container">
+            <div class="logo-brand">
+                <div class="logo-icon shine-effect">
+                    <i class="fas fa-fire-extinguisher"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Austin Scale Busters</h1>
+                    <p>Premium Plumbing Solutions | 5.0★ Rated</p>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonial">Testimonial</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="#contact" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Premium Hero Section -->
+    <section class="premium-hero section-padding" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>PERFECT 5.0★ RATING | PREMIUM PLUMBING EXCELLENCE</span>
+                </div>
+                
+                <h1>Austin's Most Trusted Plumbing Experts</h1>
+                <p>Experience unparalleled plumbing services with a perfect 5.0 rating. Our team of experts delivers reliable, efficient solutions with exceptional craftsmanship that Austin homeowners trust.</p>
+                
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-calendar-check"></i> Schedule Service</a>
+                    <a href="#services" class="btn btn-primary"><i class="fas fa-wrench"></i> Explore Services</a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5.0★</span>
+                        <span class="stat-label">Perfect Rating</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Expert</span>
+                        <span class="stat-label">Technicians</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Emergency Service</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium About Section -->
+    <section class="premium-about section-padding" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-subtitle">Why Choose Us</span>
+                    <h2>Plumbing Excellence with a Perfect Record</h2>
+                    <p>Austin Scale Busters Incorporated has earned a flawless 5.0 rating by delivering exceptional plumbing services with unmatched reliability and expertise. We're not just plumbers - we're your trusted partners in home maintenance.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>5.0 Star Rated</h4>
+                                <p>Perfect customer satisfaction rating with exceptional service quality that exceeds expectations every time.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Rapid Response</h4>
+                                <p>Quick, efficient service with minimal disruption to your daily routine. We value your time as much as you do.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Guaranteed Work</h4>
+                                <p>All our work comes with a comprehensive guarantee, ensuring peace of mind and long-term satisfaction.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Professional Plumbing Service">
+                    <div class="rating-badge">
+                        <h3>5.0★</h3>
+                        <p>PERFECT RATING</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Services -->
+    <section class="premium-services section-padding" id="services">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-subtitle">Our Expertise</span>
+                <h2>Premium Plumbing Solutions</h2>
+                <p>From routine maintenance to complex installations, we provide comprehensive plumbing services backed by our perfect 5.0 rating and commitment to excellence.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1621967299229-c6e7085b9f54?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Scale Removal Services">
+                    </div>
+                    <div class="service-content">
+                        <h3>Scale Removal & Prevention</h3>
+                        <p>Advanced scale removal techniques and preventive solutions to protect your plumbing system from mineral buildup and extend its lifespan.</p>
+                        <a href="#contact" class="service-link">Schedule Scale Removal <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Emergency Plumbing">
+                    </div>
+                    <div class="service-content">
+                        <h3>Emergency Plumbing</h3>
+                        <p>24/7 emergency response for burst pipes, major leaks, and urgent plumbing issues. Fast, reliable service when you need it most.</p>
+                        <a href="#contact" class="service-link">Request Emergency Service <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1596394516093-9d7d4c26b0aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Water Heater Services">
+                    </div>
+                    <div class="service-content">
+                        <h3>Water Heater Services</h3>
+                        <p>Installation, repair, and maintenance of traditional and tankless water heaters. Energy-efficient solutions with expert installation.</p>
+                        <a href="#contact" class="service-link">Schedule Water Heater Service <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1621967299229-c6e7085b9f54?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Drain Services">
+                    </div>
+                    <div class="service-content">
+                        <h3>Drain & Sewer Services</h3>
+                        <p>Comprehensive drain cleaning, sewer line inspection, and repair services using state-of-the-art equipment and techniques.</p>
+                        <a href="#contact" class="service-link">Solve Drain Issues <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Testimonial -->
+    <section class="premium-testimonial section-padding" id="testimonial">
+        <div class="container">
+            <div class="testimonial-content">
+                <h2>Our Perfect 5.0 Rating Speaks Volumes</h2>
+                <p>Don't just take our word for it - hear from our satisfied customers who've experienced the Austin Scale Busters difference.</p>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="testimonial-text">
+                        "Great, reliable service and very experienced. Austin Scale Busters delivered exactly what they promised - professional, efficient plumbing solutions with outstanding results. I couldn't be more satisfied with their work!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">DW</div>
+                        <div class="author-info">
+                            <h4>David Wallis</h4>
+                            <p>Satisfied Customer | 5-Star Review</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium CTA -->
+    <section class="premium-cta section-padding">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Experience 5.0 Star Plumbing Service</h2>
+                <p>Join our growing list of perfectly satisfied customers. Contact Austin Scale Busters today for plumbing solutions that exceed expectations and deliver exceptional results every time.</p>
+                
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+                    <a href="#contact" class="btn btn-primary"><i class="fas fa-envelope"></i> Get Free Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Contact -->
+    <section class="premium-contact section-padding" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Contact Our 5.0 Star Team</h2>
+                    <p>Ready to experience perfect plumbing service? Fill out the form and our expert team will get back to you promptly. For urgent matters, we offer 24/7 emergency service.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p>Available for calls during business hours</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div>
+                                <h4>Our Rating</h4>
+                                <p>Perfect 5.0★ Google Reviews</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Service Hours</h4>
+                                <p>Monday - Sunday: 9:00 AM - 7:00 PM</p>
+                                <p>24/7 Emergency Service Available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="serviceRequestForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" class="form-control" placeholder="John Smith" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="john@example.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="(512) 123-4567" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="serviceType">Service Needed *</label>
+                            <select id="serviceType" class="form-control" required>
+                                <option value="">Select a service</option>
+                                <option value="scale">Scale Removal Service</option>
+                                <option value="emergency">Emergency Plumbing</option>
+                                <option value="water-heater">Water Heater Service</option>
+                                <option value="drain">Drain & Sewer Service</option>
+                                <option value="general">General Plumbing</option>
+                                <option value="other">Other Service</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Service Details *</label>
+                            <textarea id="message" class="form-control" rows="4" placeholder="Please describe your plumbing issue or service needs..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-secondary" style="width: 100%;">Submit Service Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="premium-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo-brand" style="margin-bottom: 25px;">
+                        <div class="logo-icon" style="width: 55px; height: 55px;">
+                            <i class="fas fa-fire-extinguisher"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h1 style="font-size: 1.7rem;">Austin Scale Busters</h1>
+                        </div>
+                    </div>
+                    <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 25px; font-size: 1.05rem;">Premium plumbing solutions with a perfect 5.0 rating. Experience exceptional service, reliability, and craftsmanship that Austin homeowners trust.</p>
+                    
+                    <div class="footer-cta">
+                        <h4>24/7 Emergency Service Available</h4>
+                        <a href="#contact" class="btn btn-secondary" style="margin-top: 20px; width: 100%;"><i class="fas fa-phone"></i> Contact Us Now</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonial">Testimonial</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Scale Removal</a></li>
+                        <li><a href="#services">Emergency Plumbing</a></li>
+                        <li><a href="#services">Water Heater Services</a></li>
+                        <li><a href="#services">Drain & Sewer Services</a></li>
+                        <li><a href="#services">General Plumbing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Our Excellence</h3>
+                    <ul class="footer-links">
+                        <li>5.0★ Perfect Rating</li>
+                        <li>Reliable Service</li>
+                        <li>Expert Technicians</li>
+                        <li>Satisfaction Guarantee</li>
+                    </ul>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-google"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Austin Scale Busters Incorporated. All rights reserved. | Premium Plumbing Solutions with 5.0★ Rating</p>
+                <p style="margin-top: 15px; font-size: 0.9rem;">Perfect 5.0★ Google Reviews | Serving Austin with Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab" id="floatingActionBtn">
+        <i class="fas fa-phone-alt"></i>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        const header = document.querySelector('.premium-header');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 50) {
+                header.style.boxShadow = 'var(--shadow-md)';
+            } else {
+                header.style.boxShadow = 'var(--shadow-sm)';
+            }
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 768) {
+                    navMenu.classList.remove('active');
+                    mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+        });
+        
+        // Form Submission
+        const serviceForm = document.getElementById('serviceRequestForm');
+        serviceForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const serviceType = document.getElementById('serviceType').value;
+            const phone = document.getElementById('phone').value;
+            
+            // Simulate form submission
+            const serviceLabels = {
+                'scale': 'Scale Removal Service',
+                'emergency': 'Emergency Plumbing',
+                'water-heater': 'Water Heater Service',
+                'drain': 'Drain & Sewer Service',
+                'general': 'General Plumbing',
+                'other': 'Plumbing Service'
+            };
+            
+            // Show success message
+            alert(`Thank you, ${name}! Your ${serviceLabels[serviceType] || 'plumbing service'} request has been received by our 5.0★ rated team. We'll contact you at ${phone} within 30 minutes to schedule your perfect service experience.`);
+            
+            // Reset form
+            serviceForm.reset();
+        });
+        
+        // Floating Action Button
+        const fab = document.getElementById('floatingActionBtn');
+        fab.addEventListener('click', function() {
+            // Scroll to contact section
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        });
+        
+        // Service Card Hover Effects
+        const serviceCards = document.querySelectorAll('.service-card');
+        serviceCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-15px)';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+        
+        // Initialize header
+        if (window.scrollY > 50) {
+            header.style.boxShadow = 'var(--shadow-md)';
+        }
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add emergency contact alert for emergency service selection
+        const emergencyOption = document.querySelector('option[value="emergency"]');
+        if (emergencyOption) {
+            const selectElement = document.getElementById('serviceType');
+            selectElement.addEventListener('change', function() {
+                if (this.value === 'emergency') {
+                    setTimeout(() => {
+                        alert("For immediate emergency service, please use the 'Call Now' button for fastest response.");
+                    }, 100);
+                }
+            });
+        }
+        
+        // Add shine effect to logo on hover
+        const logoIcon = document.querySelector('.logo-icon');
+        logoIcon.addEventListener('mouseenter', function() {
+            this.classList.add('shine-effect');
+        });
+    </script>
+</body>
+</html>
